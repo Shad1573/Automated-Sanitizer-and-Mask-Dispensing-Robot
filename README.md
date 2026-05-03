@@ -1,4 +1,78 @@
-# Automated Sanitizer and Mask Dispensing Robot
-This project is aimed at creating the Automated Hygiene and Mask Dispensing Robot that will improve the safety of the population due to absence  of any human contact. The primary goal is the identification of approaching users and the automatic dispensing of hand sanitizers and masks. The Arduino Uno , PIR sensor and ultrasonic sensor are used to sense human movement and measure distance , IR proximity sensors and actuators, i.e., a sanitizer pump and a dc motor are used to dispense masks and sanitizer. There is a 16x 2 LCD screen, which takes the user through the procedure. The operations are all automated, hygienic as well aimed at avoiding repeated triggering.
-The prototype can show a valid low-cost, cost-effective solution applicable in crowded social places. Sustainably, it would promote improved physical hygiene practices, minimize physical contact with communal surfaces and provide practical way to individual health in resource-constrained areas, such as Bangladesh.
+# 🤖 Automated Sanitizer & Mask Dispensing Robot
 
+A smart, contactless hygiene solution designed to promote safety and reduce physical interaction in public spaces.
+
+---
+
+## 🚀 Overview
+The **Automated Sanitizer and Mask Dispensing Robot** is a low-cost hardware system that detects users and automatically dispenses hand sanitizer and face masks — completely touch-free.
+
+Built using microcontroller-based automation, the system ensures hygienic interaction and minimizes the risk of contamination in crowded environments such as campuses, hospitals, and public facilities.
+
+---
+
+## 🎯 Key Features
+- 🧍 Human Detection using PIR sensor  
+- 📏 Distance Measurement via ultrasonic sensor  
+- 🧴 Automatic Sanitizer Dispensing using pump control  
+- 😷 Mask Dispensing Mechanism using DC motor  
+- 📟 User Guidance Interface with 16×2 LCD display  
+- 🔁 Smart Trigger Logic to prevent repeated activation  
+- 💡 Fully contactless and automated operation  
+
+---
+
+## 🛠️ Hardware Components
+- Arduino Uno  
+- PIR Motion Sensor  
+- Ultrasonic Sensor  
+- IR Proximity Sensors  
+- DC Motor (Mask dispenser)  
+- Sanitizer Pump  
+- 16×2 LCD Display  
+- Power Supply Unit  
+
+---
+
+## ⚙️ How It Works
+1. The system detects human presence using the PIR sensor  
+2. Ultrasonic sensor measures distance to confirm proximity  
+3. LCD displays instructions for the user  
+4. Sanitizer is dispensed automatically via pump  
+5. Mask is released using motor-driven mechanism  
+6. System resets intelligently to avoid duplicate triggers  
+
+---
+
+## 🌍 Impact & Use Cases
+This project demonstrates a **cost-effective and scalable solution** for:
+- 🏥 Hospitals and clinics  
+- 🏫 Educational institutions  
+- 🛍️ Shopping malls and public venues  
+- 🌐 Resource-constrained environments (e.g., Bangladesh)
+
+By reducing physical contact and encouraging hygiene, it contributes to safer public interactions and improved health practices.
+
+---
+
+## 📈 Future Improvements
+- Integration with IoT for remote monitoring  
+- Face mask detection using computer vision  
+- Solar-powered version for sustainability  
+- Data logging for usage analytics  
+
+---
+
+## 📸 Demo & Media
+_Add images or videos here_
+
+---
+
+## 👨‍💻 Author
+**Shadman Salif Swanan**  
+GitHub: https://github.com/Shad1573  
+
+---
+
+## ⭐ Support
+If you like this project, consider giving it a ⭐ on GitHub!
