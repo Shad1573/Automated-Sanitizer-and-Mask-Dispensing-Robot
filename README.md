@@ -49,7 +49,7 @@ This project demonstrates a **cost-effective and scalable solution** for:
 - 🏥 Hospitals and clinics  
 - 🏫 Educational institutions  
 - 🛍️ Shopping malls and public venues  
-- 🌐 Resource-constrained environments (e.g., Bangladesh)
+- 🌐 Resource-constrained environments (e.g., Bangladesh, India, Pakistan)
 
 By reducing physical contact and encouraging hygiene, it contributes to safer public interactions and improved health practices.
 
